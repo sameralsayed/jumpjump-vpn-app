@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="description" content="Jump Jump VPN - تطبيق VPN مجاني وآمن. تصفح الإنترنت بخصوصية وأمان، اتصال سريع بخوادم عالمية، حماية الخصوصية، بدون تسجيل.">
+  <meta name="keywords" content="VPN, ج jump jump vpn, فتح المواقع, vpn مجاني, proxy, تصفح آمن, خصوصية, حماية, أمان الإنترنت, vpn سريع, خوادم vpn, اتصال آمن">
+  <meta name="author" content="سامر السيد">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Jump Jump VPN 🛡️ | VPN مجاني وآمن - تصفح بخصوصية">
+  <meta property="og:description" content="اتصال VPN سريع وآمن. تصفح الإنترنت بحرية وخصوصية مع خوادم عالمية.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bio.link/samer">
+  <meta name="theme-color" content="#1a73e8">
+  <title>Jump Jump VPN 🛡️ | VPN مجاني وآمن - تصفح بخصوصية وأمان</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="/"><i class="fas fa-shield-halved"></i> Jump Jump VPN</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#dashboard"><i class="fas fa-gauge-high"></i> لوحة التحكم</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servers"><i class="fas fa-server"></i> الخوادم</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features"><i class="fas fa-star"></i> المميزات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stats"><i class="fas fa-chart-simple"></i> الإحصائيات</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <button id="themeToggle" class="btn btn-outline-light rounded-circle theme-btn" title="تغيير الثيم"><i class="fas fa-moon"></i></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero-section" id="dashboard">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-center text-lg-start hero-content">
+          <div class="hero-badge"><i class="fas fa-bolt"></i> VPN مجاني - بدون تسجيل</div>
+          <h1 class="hero-title">تصفح الإنترنت<br><span class="text-gradient-light">بحرية وأمان</span></h1>
+          <p class="hero-desc">اتصل بخوادم VPN فائقة السرعة حول العالم. حمِ خصوصيتك، افتح المواقع المحجوبة، وتصفح بدون حدود مع Jump Jump VPN.</p>
+          <div class="hero-action mt-4">
+            <div class="connect-btn-wrapper">
+              <button class="connect-btn" id="mainConnectBtn">
+                <div class="connect-btn-inner">
+                  <span class="connect-icon"><i class="fas fa-power-off"></i></span>
+                  <span class="connect-text" id="connectText">اضغط للاتصال</span>
+                </div>
+                <div class="connect-status" id="connectStatus">غير متصل</div>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center hero-visual">
+          <div class="vpn-globe">
+            <div class="globe-ring"></div>
+            <div class="globe-ring ring-2"></div>
+            <div class="globe-ring ring-3"></div>
+            <div class="globe-center">
+              <i class="fas fa-shield-halved"></i>
+            </div>
+            <div class="globe-dot dot-1"><i class="fas fa-location-dot"></i></div>
+            <div class="globe-dot dot-2"><i class="fas fa-location-dot"></i></div>
+            <div class="globe-dot dot-3"><i class="fas fa-location-dot"></i></div>
+            <div class="globe-dot dot-4"><i class="fas fa-location-dot"></i></div>
+            <div class="globe-dot dot-5"><i class="fas fa-location-dot"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path fill="currentColor" d="M0,32L48,37.3C96,43,192,53,288,58.7C384,64,480,64,576,58.7C672,53,768,43,864,48C960,53,1056,75,1152,80C1248,85,1344,75,1392,69.3L1440,64L1440,100L1392,100C1344,100,1248,100,1152,100C1056,100,960,100,864,100C768,100,672,100,576,100C480,100,384,100,288,100C192,100,96,100,48,100L0,100Z"></path></svg></div>
+  </header>
+
+  <!-- ===== VIP Dashboard ===== -->
+  <section class="dashboard-section" id="servers">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="status-card" id="connectionCard">
+            <div class="status-header"><i class="fas fa-circle"></i> حالة الاتصال</div>
+            <div class="status-body text-center">
+              <div class="connection-indicator" id="connectionIndicator">
+                <div class="indicator-ring"><div class="indicator-dot" id="indicatorDot"></div></div>
+              </div>
+              <h3 id="connectionStateText">غير متصل</h3>
+              <p class="text-muted" id="connectionSubtext">اضغط على زر الاتصال للبدء</p>
+              <div class="connection-details mt-3" id="connDetails" style="display:none;">
+                <div class="detail-row"><span>🌐 IP وهمي</span><strong id="virtualIp">-</strong></div>
+                <div class="detail-row"><span>📍 الخادم</span><strong id="connectedServer">-</strong></div>
+                <div class="detail-row"><span>⏱ مدة الاتصال</span><strong id="connectionTimer">00:00</strong></div>
+              </div>
+              <button class="btn btn-lg w-100 mt-3" id="dashboardConnectBtn">
+                <i class="fas fa-power-off"></i> <span>اتصال</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="server-card">
+            <div class="server-header"><i class="fas fa-server"></i> اختر الخادم</div>
+            <div class="server-body">
+              <div class="server-search mb-3">
+                <i class="fas fa-search"></i>
+                <input type="text" id="serverSearch" class="form-control" placeholder="🔍 ابحث عن خادم...">
+              </div>
+              <div class="server-list" id="serverList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== استخدام البيانات ===== -->
+  <section class="data-usage-section">
+    <div class="container">
+      <div class="usage-card">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center">
+            <div class="usage-ring">
+              <svg viewBox="0 0 100 100">
+                <circle class="bg-ring" cx="50" cy="50" r="42"/>
+                <circle class="progress-ring" id="usageRing" cx="50" cy="50" r="42"
+                  stroke-dasharray="264" stroke-dashoffset="185"/>
+              </svg>
+              <div class="usage-ring-text">
+                <span id="usagePercent">30%</span>
+                <small>مستخدم</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="row g-3 text-center">
+              <div class="col-4"><div class="usage-stat"><i class="fas fa-arrow-down"></i><span><strong id="downData">0</strong> MB</span><small>تحميل</small></div></div>
+              <div class="col-4"><div class="usage-stat"><i class="fas fa-arrow-up"></i><span><strong id="upData">0</strong> MB</span><small>رفع</small></div></div>
+              <div class="col-4"><div class="usage-stat"><i class="fas fa-gauge-high"></i><span><strong id="speedData">0</strong> Mbps</span><small>السرعة</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== المميزات ===== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">✨ مميزات Jump Jump VPN</span>
+        <h2>لماذا <span class="text-gradient">Jump Jump VPN</span>؟</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="feature-item"><div class="fi-icon"><i class="fas fa-bolt"></i></div><h4>سرعة فائقة</h4><p>خوادم عالية السرعة تضمن لك تصفحاً سلساً بدون تقطيع</p></div></div>
+        <div class="col-md-4"><div class="feature-item"><div class="fi-icon"><i class="fas fa-globe"></i></div><h4>خوادم عالمية</h4><p>أكثر من 50 خادماً في 30 دولة حول العالم للاختيار</p></div></div>
+        <div class="col-md-4"><div class="feature-item"><div class="fi-icon"><i class="fas fa-lock"></i></div><h4>تشفير كامل</h4><p>تشفير عسكري AES-256 لحماية بياناتك وخصوصيتك</p></div></div>
+        <div class="col-md-4"><div class="feature-item"><div class="fi-icon"><i class="fas fa-user-secret"></i></div><h4>بدون تسجيل</h4><p>لا نحتفظ بسجلات أو بيانات عن نشاطك على الإنترنت</p></div></div>
+        <div class="col-md-4"><div class="feature-item"><div class="fi-icon"><i class="fas fa-infinity"></i></div><h4>غير محدود</h4><p>بيانات غير محدودة، بدون حدود على السرعة أو الحجم</p></div></div>
+        <div class="col-md-4"><div class="feature-item"><div class="fi-icon"><i class="fas fa-mobile-screen-button"></i></div><h4>متعدد المنصات</h4><p>يعمل على جميع الأجهزة: ويب، جوال، تابلت، ديسكتوب</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الإحصائيات ===== -->
+  <section class="stats-highlight" id="stats">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3"><div class="hs-item"><i class="fas fa-server"></i><span class="hs-num" data-target="78">0</span><span>خادم نشط</span></div></div>
+        <div class="col-6 col-md-3"><div class="hs-item"><i class="fas fa-flag"></i><span class="hs-num" data-target="34">0</span><span>دولة</span></div></div>
+        <div class="col-6 col-md-3"><div class="hs-item"><i class="fas fa-users"></i><span class="hs-num" data-target="985000">0</span><span>مستخدم</span></div></div>
+        <div class="col-6 col-md-3"><div class="hs-item"><i class="fas fa-shield-halved"></i><span class="hs-num" data-target="100">0</span><span>% أمان</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== مراجعات المستخدمين ===== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">💬 آراء المستخدمين</span>
+        <h2>ماذا يقول <span class="text-gradient">المستخدمون</span>؟</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="testimonial-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>"أفضل VPN مجاني استخدمته على الإطلاق! سرعة رائعة وخوادم ممتازة."</p><div class="t-user"><i class="fas fa-user-circle"></i><span>أحمد - السعودية</span></div></div></div>
+        <div class="col-md-4"><div class="testimonial-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>"اشتغل معاي حتى في الأماكن اللي كل التطبيقات تنقطع فيها. يستحق التجربة!"</p><div class="t-user"><i class="fas fa-user-circle"></i><span>سارة - الإمارات</span></div></div></div>
+        <div class="col-md-4"><div class="testimonial-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>"سهل جداً، بس ضغطة وحدة وتتصل. حماية ممتازة للخصوصية وبدون تسجيل."</p><div class="t-user"><i class="fas fa-user-circle"></i><span>محمد - مصر</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="footer-brand"><i class="fas fa-shield-halved"></i> Jump Jump VPN</div>
+          <p class="footer-desc">تطبيق VPN مجاني وآمن يتيح لك تصفح الإنترنت بحرية وخصوصية. اتصال سريع، خوادم عالمية، حماية كاملة للبيانات.</p>
+          <div class="footer-tags">
+            <span class="ftag">VPN</span><span class="ftag">Free VPN</span><span class="ftag">خصوصية</span>
+            <span class="ftag">أمان</span><span class="ftag">تصفح آمن</span><span class="ftag">Proxy</span>
+            <span class="ftag">شبكة خاصة</span><span class="ftag">تشفير</span>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <h5>الأقسام</h5>
+          <ul class="footer-links">
+            <li><a href="#dashboard"><i class="fas fa-gauge-high"></i> لوحة التحكم</a></li>
+            <li><a href="#servers"><i class="fas fa-server"></i> الخوادم</a></li>
+            <li><a href="#features"><i class="fas fa-star"></i> المميزات</a></li>
+            <li><a href="#stats"><i class="fas fa-chart-simple"></i> الإحصائيات</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>روابط</h5>
+          <ul class="footer-links">
+            <li><a href="https://bio.link/samer" target="_blank"><i class="fas fa-globe"></i> bio.link/samer</a></li>
+            <li><a href="#"><i class="fas fa-envelope"></i> support@jumpjumpvpn.app</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p>صُنع بواسطة <span class="heart">♥️</span> <a href="https://bio.link/samer" target="_blank" class="footer-author">سامر السيد</a></p>
+        <p class="copyright">حقوق الطبع والنشر محفوظة لـ سامر السيد &copy; 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastContainer"></div>
+  <button id="scrollTopBtn" class="scroll-top-btn"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
